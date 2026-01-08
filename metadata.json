@@ -1,0 +1,5 @@
+{
+  "name": "PontuaChat",
+  "description": "Intelligent chat analysis tool focused on TMA reduction and quality assurance using Gemini AI.",
+  "requestFramePermissions": []
+}
